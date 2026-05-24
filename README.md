@@ -161,8 +161,4 @@ tama -p /var/www -f wp-config.php
 - Symlinks skipped
 - No git history scanning (by design)
 
----
-
----
-
 GNU GPL 3.0  License · **Star it if it saved your keys.**
