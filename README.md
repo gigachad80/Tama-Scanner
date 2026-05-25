@@ -8,9 +8,9 @@ tama -p C:\ -o report.txt
 tama -p /home -f .env.production
 ```
 
----
 
-## Table of Contents
+
+### Table of Contents
 
 | # | Section |
 |---|---|
@@ -22,11 +22,11 @@ tama -p /home -f .env.production
 | 6 | [Usage](#usage) |
 | 7 | [Output](#output) |
 | 8 | [Limitations](#limitations) |
-| 9 | [Legal](#legal) |
 
----
 
-## The Problem
+
+
+### The Problem
 
 You're building a SaaS. Your `Downloads/` has multiple projects — each with its own `.env`, `config.json`, maybe a `terraform.tfvars`. You don't remember which project uses which credential.
 
@@ -41,9 +41,8 @@ Gitleaks won't help cause your projects aren't repos. TruffleHog won't help bcz 
 
 That's Tama.
 
----
 
-## How It Works
+### How It Works
 
 Point it at any path. It walks the entire tree, matches against 80+ known sensitive filenames, and prints each file's **full content + exact path** live as it finds them.
 
@@ -56,9 +55,8 @@ Downloads/
 
 No regex. No network. No git. Single binary.
 
----
 
-## Tama vs GitLeaks / TruffleHog
+### Tama vs GitLeaks / TruffleHog
 
 | | Tama | GitLeaks | TruffleHog |
 |---|---|---|---|
@@ -73,28 +71,15 @@ No regex. No network. No git. Single binary.
 
 **Bottom line:** GitLeaks/TruffleHog prevent secrets from entering git. Tama answers *"where on my machine is an exposed file right now, and what's in it?"*
 
----
 
-## What It Detects
+
+### What It Detects
 
 **By filename (80+ targets)**
+**View full list here 👉**[here](https://github.com/gigachad80/Tama-Scanner/blob/main/tama.go#L60)
 
-| Category | Examples |
-|---|---|
-| Env files | `.env`, `.env.*` (all variants) |
-| Config | `config.json/yaml/toml`, `secrets.json`, `appsettings.production.json` |
-| Cloud/Infra | `credentials.json`, `terraform.tfvars`, `terraform.tfstate`, `kubeconfig` |
-| SSH | `id_rsa`, `id_ed25519`, `id_dsa`, `id_ecdsa` |
-| Web/CMS | `wp-config.php`, `.htpasswd`, `database.yml`, `db.php` |
-| Package managers | `.npmrc`, `.pypirc`, `.netrc`, `.pgpass`, `.boto` |
-| History | `.bash_history`, `.zsh_history`, `.fish_history` |
-| System | `passwd`, `shadow` |
 
-**By extension:** `.pem .key .p12 .pfx .cer .crt .ppk .jks .keystore .token .secret .sql`
-
----
-
-## Install
+### Install
 
 ```bash
 git clone https://github.com/gigachad80/Tama-Scanner
@@ -104,9 +89,8 @@ go build -o tama main.go
 
 Requires Go 1.21+. Produces a single static binary.
 
----
 
-## Usage
+### Usage
 
 | Flag | Description |
 |---|---|
@@ -131,9 +115,8 @@ tama -p ~/projects -f .env.production
 tama -p /var/www -f wp-config.php
 ```
 
----
 
-## Output
+### Output
 
 ```
   ──────────────────────────────────────────────────────────────────
@@ -152,9 +135,8 @@ tama -p /var/www -f wp-config.php
   ············································································
 ```
 
----
 
-## Limitations
+### Limitations
 
 - Matches by **filename only** -  no content-regex scanning
 - Files >5MB skipped, output truncated at 5000 lines
