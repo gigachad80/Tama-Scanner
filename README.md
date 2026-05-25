@@ -21,7 +21,7 @@ tama -p C:\ -o report.txt
 tama -p /home -f .env.production
 ```
 
-
+---
 
 ### Table of Contents
 
@@ -38,6 +38,7 @@ tama -p /home -f .env.production
 
 
 
+---
 
 ### The Problem
 
@@ -54,6 +55,7 @@ Gitleaks won't help cause your projects aren't repos. TruffleHog won't help bcz 
 
 That's Tama.
 
+---
 
 ### How It Works
 
@@ -68,6 +70,7 @@ Downloads/
 
 No regex. No network. No git. Single binary.
 
+---
 
 ### Tama vs GitLeaks / TruffleHog
 
@@ -85,6 +88,7 @@ No regex. No network. No git. Single binary.
 **Bottom line:** GitLeaks/TruffleHog prevent secrets from entering git. Tama answers *"where on my machine is an exposed file right now, and what's in it?"*
 
 
+---
 
 ### What It Detects
 
@@ -102,6 +106,7 @@ go build -o tama main.go
 
 Requires Go 1.21+. Produces a single static binary.
 
+---
 
 ### Usage
 
