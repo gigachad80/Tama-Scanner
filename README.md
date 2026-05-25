@@ -93,7 +93,7 @@ No regex. No network. No git. Single binary.
 ### What It Detects
 
 **By filename (80+ targets)**
-**View full list here 👉**[here](https://github.com/gigachad80/Tama-Scanner/blob/main/tama.go#L60)
+**View full list here 👉**[here](https://github.com/gigachad80/Tama-Scanner/blob/main/tama.go#L60)👈🫠🫠
 
 
 ### Install
