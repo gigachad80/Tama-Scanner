@@ -1,4 +1,17 @@
-# Tama — Local Sensitive File Scanner
+<div align="center">
+
+# Tama-Scanner
+
+[![Go Version](https://img.shields.io/badge/Go-1.20+-00ADD8?style=flat-square&logo=go&logoColor=white)](https://golang.org)
+[![License](https://img.shields.io/badge/License-GNU--GPL--3.0-green?style=flat-square)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows%20%7C%20macOS-lightgrey?style=flat-square)]()
+[![Maintained](https://img.shields.io/badge/Maintained-Yes-brightgreen?style=flat-square)]()
+![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)
+![Development Time](https://img.shields.io/badge/Development%20Time-%20Approx%201%20hour%207%20min-blue.svg)
+
+</div>
+
+### Tama — Local Sensitive File Scanner
 
 > Supply chain attack just dropped. You have 6 projects in Downloads. You don't know which one has your OpenAI key exposed. **Tama tells you in 10 seconds.**
 
@@ -143,4 +156,17 @@ tama -p /var/www -f wp-config.php
 - Symlinks skipped
 - No git history scanning (by design)
 
+----
+
 GNU GPL 3.0  License · **Star it if it saved your keys.**
+
+----
+
+
+Contact :
+[github.com/gigachad80](https://github.com/gigachad80) · `pookielinuxuser@tutamail.com`
+
+</div>
+
+#### First release : May 25th, 2026
+#### Last updated : May 25th,2026
